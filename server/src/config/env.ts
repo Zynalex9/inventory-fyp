@@ -12,6 +12,8 @@ export const env = {
   DB_PASSWORD: requireEnv('DB_PASSWORD'),
   JWT_SECRET: requireEnv('JWT_SECRET'),
   JWT_REFRESH_SECRET: requireEnv('JWT_REFRESH_SECRET'),
+  ACCESS_TOKEN_EXPIRY: process.env.ACCESS_TOKEN_EXPIRY || '15m',
+  REFRESH_TOKEN_EXPIRY: process.env.REFRESH_TOKEN_EXPIRY || '7d',
   GEMINI_API_KEY: requireEnv('GEMINI_API_KEY'),
   EMAIL_USER: requireEnv('EMAIL_USER'),
   EMAIL_PASS: requireEnv('EMAIL_PASS'),
