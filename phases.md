@@ -7,7 +7,7 @@
 ## Project Context (Read Before Any Phase)
 
 ### What This System Does
-A web-based inventory management system for a **university**. Every physical item across all university departments — chairs, computers, lab equipment, projectors, furniture, lab chemicals, library books, sports equipment, etc. — is tracked here. Staff can add, update, locate, and request items. Managers can approve, transfer, and report on inventory. Admins control everything. An AI layer (Google Gemini free tier) provides smart alerts, search assistance, and auto-reorder suggestions.
+A web-based inventory management system for the **Computer Science Department**. Every physical item within the CS department — computers, lab equipment, projectors, servers, furniture, etc. — is tracked here. Staff can add, update, locate, and request items. Managers can approve, transfer, and report on inventory. Admins control everything. An AI layer (Google Gemini free tier) provides smart alerts, search assistance, and auto-reorder suggestions.
 
 ### Who Uses It
 | Role | Access Level |
