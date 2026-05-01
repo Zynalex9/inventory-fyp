@@ -21,10 +21,9 @@
     "erasableSyntaxOnly": true,
     "noFallthroughCasesInSwitch": true,
     "paths": {
-      "@/*": [
-        "./src/*"
-      ]
+      "@/*": ["./src/*"],
+      "@inventory/shared": ["../shared/types/index.ts"]
     }
   },
-  "include": ["src"]
+  "include": ["src", "../shared/types"]
 }
